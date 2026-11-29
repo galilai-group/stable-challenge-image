@@ -101,45 +101,6 @@
     },
     {
       "rank": 8,
-      "participant": "23bb3976d802e28f",
-      "participant_id": "23bb3976d802e28f",
-      "groups": [],
-      "score": 0.7287,
-      "metrics": {
-        "score": 0.7287
-      },
-      "status": "succeeded",
-      "submission_id": "01efb7b5fdc833b9f6b0695cb809941fc959ab6aecf3c16c2a9cdec6c8f7878b",
-      "submitted_at": "2026-11-28T07:04:34.135Z"
-    },
-    {
-      "rank": 9,
-      "participant": "ed4a2cba392e2d59",
-      "participant_id": "ed4a2cba392e2d59",
-      "groups": [],
-      "score": 0.7273,
-      "metrics": {
-        "score": 0.7273
-      },
-      "status": "succeeded",
-      "submission_id": "1a36c9d73b5113f143c8c1de18151a1e6183528743fdd6abe83bf5b6e02a436e",
-      "submitted_at": "2026-11-28T02:30:21.563Z"
-    },
-    {
-      "rank": 10,
-      "participant": "14a0d1db004396e4",
-      "participant_id": "14a0d1db004396e4",
-      "groups": [],
-      "score": 0.7257,
-      "metrics": {
-        "score": 0.7257
-      },
-      "status": "succeeded",
-      "submission_id": "8d4e621d74b517ed42dd971d8504b02b5829264d8273eaa200dc95eb07b34c4e",
-      "submitted_at": "2026-11-28T02:51:40.088Z"
-    },
-    {
-      "rank": 11,
       "participant": "c2f584c49bbf5988",
       "participant_id": "c2f584c49bbf5988",
       "groups": [],
@@ -152,20 +113,7 @@
       "submitted_at": "2026-11-24T05:07:52.502Z"
     },
     {
-      "rank": 12,
-      "participant": "f32524d72582d707",
-      "participant_id": "f32524d72582d707",
-      "groups": [],
-      "score": 0.7163,
-      "metrics": {
-        "score": 0.7163
-      },
-      "status": "succeeded",
-      "submission_id": "0a27ee266fd6b0ff95162d860da97c4fe72c7f517825dea70043600cdca0decf",
-      "submitted_at": "2026-11-28T22:09:03.330Z"
-    },
-    {
-      "rank": 13,
+      "rank": 9,
       "participant": "4ca9cbc9df9528ee",
       "participant_id": "4ca9cbc9df9528ee",
       "groups": [],
@@ -178,20 +126,7 @@
       "submitted_at": "2026-11-17T02:15:31.820Z"
     },
     {
-      "rank": 14,
-      "participant": "4ed97784f5637894",
-      "participant_id": "4ed97784f5637894",
-      "groups": [],
-      "score": 0.7087,
-      "metrics": {
-        "score": 0.7087
-      },
-      "status": "succeeded",
-      "submission_id": "a239f02f875ae8ea579cc488acf24e86ced5e677f679a7a97d980336ae816c98",
-      "submitted_at": "2026-11-28T17:27:51.191Z"
-    },
-    {
-      "rank": 15,
+      "rank": 10,
       "participant": "d4a39fe38f2e7fe2",
       "participant_id": "d4a39fe38f2e7fe2",
       "groups": [],
@@ -204,7 +139,7 @@
       "submitted_at": "2026-11-18T16:09:42.661Z"
     },
     {
-      "rank": 16,
+      "rank": 11,
       "participant": "acc6b34686ea4977",
       "participant_id": "acc6b34686ea4977",
       "groups": [],
@@ -217,7 +152,7 @@
       "submitted_at": "2026-11-27T02:44:25.796Z"
     },
     {
-      "rank": 17,
+      "rank": 12,
       "participant": "e98b93c987a605b7",
       "participant_id": "e98b93c987a605b7",
       "groups": [],
@@ -230,7 +165,7 @@
       "submitted_at": "2026-11-27T23:09:39.889Z"
     },
     {
-      "rank": 18,
+      "rank": 13,
       "participant": "b85015f252a3f917",
       "participant_id": "b85015f252a3f917",
       "groups": [],
@@ -243,7 +178,7 @@
       "submitted_at": "2026-11-24T16:09:33.965Z"
     },
     {
-      "rank": 19,
+      "rank": 14,
       "participant": "dc744551c1523fe0",
       "participant_id": "dc744551c1523fe0",
       "groups": [],
@@ -256,7 +191,7 @@
       "submitted_at": "2026-11-28T22:26:21.644Z"
     },
     {
-      "rank": 20,
+      "rank": 15,
       "participant": "31df08f47e1a4706",
       "participant_id": "31df08f47e1a4706",
       "groups": [],
@@ -269,7 +204,7 @@
       "submitted_at": "2026-11-15T23:19:57.381Z"
     },
     {
-      "rank": 21,
+      "rank": 16,
       "participant": "cfef77f2ed5f6c81",
       "participant_id": "cfef77f2ed5f6c81",
       "groups": [],
@@ -282,7 +217,7 @@
       "submitted_at": "2026-11-22T16:03:35.578Z"
     },
     {
-      "rank": 22,
+      "rank": 17,
       "participant": "74c362d14aa47290",
       "participant_id": "74c362d14aa47290",
       "groups": [],
@@ -295,7 +230,7 @@
       "submitted_at": "2026-11-28T22:25:11.394Z"
     },
     {
-      "rank": 23,
+      "rank": 18,
       "participant": "898e4188c31262fe",
       "participant_id": "898e4188c31262fe",
       "groups": [],
@@ -308,7 +243,7 @@
       "submitted_at": "2026-11-19T03:08:34.843Z"
     },
     {
-      "rank": 24,
+      "rank": 19,
       "participant": "dcb2246d6c85aab4",
       "participant_id": "dcb2246d6c85aab4",
       "groups": [],
@@ -321,7 +256,7 @@
       "submitted_at": "2026-11-19T13:12:34.821Z"
     },
     {
-      "rank": 25,
+      "rank": 20,
       "participant": "4cafdefbd74292b8",
       "participant_id": "4cafdefbd74292b8",
       "groups": [],
@@ -334,7 +269,7 @@
       "submitted_at": "2026-11-16T12:49:53.478Z"
     },
     {
-      "rank": 26,
+      "rank": 21,
       "participant": "1cbd7f262a90fd7e",
       "participant_id": "1cbd7f262a90fd7e",
       "groups": [],
@@ -347,7 +282,7 @@
       "submitted_at": "2026-11-15T23:13:00.848Z"
     },
     {
-      "rank": 27,
+      "rank": 22,
       "participant": "47332cc77f55ea7c",
       "participant_id": "47332cc77f55ea7c",
       "groups": [],
@@ -360,7 +295,7 @@
       "submitted_at": "2026-11-22T01:17:55.275Z"
     },
     {
-      "rank": 28,
+      "rank": 23,
       "participant": "175cfb38c703dada",
       "participant_id": "175cfb38c703dada",
       "groups": [],
@@ -373,7 +308,7 @@
       "submitted_at": "2026-11-25T06:44:40.480Z"
     },
     {
-      "rank": 29,
+      "rank": 24,
       "participant": "605b49f8bccb8fdb",
       "participant_id": "605b49f8bccb8fdb",
       "groups": [],
@@ -386,7 +321,7 @@
       "submitted_at": "2026-11-23T23:05:24.207Z"
     },
     {
-      "rank": 30,
+      "rank": 25,
       "participant": "3657ef7ff345a727",
       "participant_id": "3657ef7ff345a727",
       "groups": [],
@@ -399,7 +334,7 @@
       "submitted_at": "2026-11-07T22:27:01.383Z"
     },
     {
-      "rank": 31,
+      "rank": 26,
       "participant": "91c967837c053836",
       "participant_id": "91c967837c053836",
       "groups": [],
@@ -412,7 +347,7 @@
       "submitted_at": "2026-11-23T04:02:38.720Z"
     },
     {
-      "rank": 32,
+      "rank": 27,
       "participant": "419b9b77e106f762",
       "participant_id": "419b9b77e106f762",
       "groups": [],
@@ -425,7 +360,7 @@
       "submitted_at": "2026-11-16T04:23:19.710Z"
     },
     {
-      "rank": 33,
+      "rank": 28,
       "participant": "bac4385833bc4c52",
       "participant_id": "bac4385833bc4c52",
       "groups": [],
@@ -448,20 +383,8 @@
       "submission_id": "43f53f122734420af7e8990d430758eb740c52b2abc135b4ef8a9c2bdcb02527",
       "submitted_at": "2026-11-29T00:45:42.197Z",
       "logs": "Evaluator did not return valid JSON. Organizers can inspect the private log for the traceback."
-    },
-    {
-      "rank": null,
-      "participant": "0c9f17a25e6c67a1",
-      "participant_id": "0c9f17a25e6c67a1",
-      "groups": [],
-      "score": null,
-      "metrics": {},
-      "status": "failed",
-      "submission_id": "54117da90eed0bf4cf681e52a0833bf2beb40019b2a206d0ccb25d06479eb1bc",
-      "submitted_at": "2026-11-28T21:00:23.872Z",
-      "logs": "Evaluator did not return valid JSON. Organizers can inspect the private log for the traceback."
     }
   ],
-  "revision": 47,
-  "updated_at": "2026-11-29T03:14:13.157Z"
+  "revision": 48,
+  "updated_at": "2026-11-29T17:48:39.277Z"
 }
