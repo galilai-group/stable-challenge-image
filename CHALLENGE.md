@@ -101,3 +101,8 @@ The submission page runs the same checks again in your browser when you choose t
 `evaluate.py` run, and only uploads files that pass. A file it rejects is not uploaded and doesn't count toward your
 daily attempts. Run `test_submission.py` locally anyway: it is quicker to iterate on, and it is the reference if
 the two ever disagree.
+
+
+## Final code submission
+
+Please submit the corresponding code for your final submission at https://forms.gle/B7eqz8aJDgr6K3i66 
