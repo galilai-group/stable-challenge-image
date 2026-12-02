@@ -476,6 +476,6 @@
       "logs": "Evaluator did not return valid JSON. Organizers can inspect the private log for the traceback."
     }
   ],
-  "revision": 51,
-  "updated_at": "2026-12-01T04:23:46.817Z"
+  "revision": 52,
+  "updated_at": "2026-12-02T03:00:10.462Z"
 }
