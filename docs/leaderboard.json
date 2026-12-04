@@ -462,21 +462,8 @@
       "status": "succeeded",
       "submission_id": "f962a150e68327dfceb936cbf74cfa54924a3c57f7ea36aacbf35e0fba45d671",
       "submitted_at": "2026-11-16T04:23:19.710Z"
-    },
-    {
-      "rank": 36,
-      "participant": "bac4385833bc4c52",
-      "participant_id": "bac4385833bc4c52",
-      "groups": [],
-      "score": 0.3703,
-      "metrics": {
-        "score": 0.3703
-      },
-      "status": "succeeded",
-      "submission_id": "04c91d7eabd6da93138d4147b5daf1bb45961a2641c4c20e706d83496a80602c",
-      "submitted_at": "2026-12-03T05:08:42.714Z"
     }
   ],
-  "revision": 55,
-  "updated_at": "2026-12-04T03:00:30.324Z"
+  "revision": 56,
+  "updated_at": "2026-12-04T16:17:34.003Z"
 }
