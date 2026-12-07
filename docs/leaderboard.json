@@ -416,13 +416,13 @@
       "participant": "3657ef7ff345a727",
       "participant_id": "3657ef7ff345a727",
       "groups": [],
-      "score": 0.6833,
+      "score": 0.6803,
       "metrics": {
-        "score": 0.6833
+        "score": 0.6803
       },
       "status": "succeeded",
-      "submission_id": "c13b3a4af256ebeca3365272f7e1e1ecdaebeca333bf8b989185f17ad4b6edfc",
-      "submitted_at": "2026-12-05T16:48:36.036Z"
+      "submission_id": "327018b20d77373594f55d68ca470666244a68a2d96937badb58eb9d6734c8ae",
+      "submitted_at": "2026-12-06T14:33:39.167Z"
     },
     {
       "rank": 33,
@@ -503,6 +503,6 @@
       "submitted_at": "2026-12-04T16:34:53.181Z"
     }
   ],
-  "revision": 68,
-  "updated_at": "2026-12-06T03:49:06.367Z"
+  "revision": 69,
+  "updated_at": "2026-12-07T03:01:13.394Z"
 }
