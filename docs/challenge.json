@@ -7,7 +7,7 @@
   "evaluator_version": "eval-b50be02711dcd16c7eadeec5026eee1d-a1943014",
   "closes_at": null,
   "anonymous": true,
-  "accepting_submissions": true,
+  "accepting_submissions": false,
   "max_bytes": 20971520,
   "daily_limit": 100,
   "repository": "galilai-group/stable-challenge-image",
